@@ -1,0 +1,4 @@
+systemName,upstreamSystems,downstreamSystems,expectedSLA,ingestionMethod,hostname,directoryPath,filePattern
+BOOKING,[],[SETTLEMENT],30,FILE_SYSTEM_WATCH,booking-01.bank.internal,/var/log/trades/orders/,*.xml
+SETTLEMENT,BOOKING,[CONFIRMATION],60,FILE_SYSTEM_WATCH,settlement-04.bank.internal,/app/settlement/outputs/,SETTLE_*.dat
+CONFIRMATION,[SETTLEMENT],[],120,FILE_SYSTEM_WATCH,match-prod.bank.internal,/data/confirmation/events/,*.json
